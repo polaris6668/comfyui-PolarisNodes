@@ -1,4 +1,4 @@
-from .save_video_node import SaveFileToPath
+from .save_to_path_node import SaveFileToPath
 
 NODE_CLASS_MAPPINGS = {
     "SaveFileToPath": SaveFileToPath,
